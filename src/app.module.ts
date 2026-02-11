@@ -4,6 +4,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { DatabaseModule } from './database/database.module';
 import { envValidationSchema } from './config/env.validation';
+import { PackagesModule } from './modules/packages/packages.module';
 
 @Module({
   imports: [
@@ -12,6 +13,7 @@ import { envValidationSchema } from './config/env.validation';
       validationSchema: envValidationSchema,
     }),
     DatabaseModule,
+    PackagesModule,
   ],
   controllers: [AppController],
   providers: [AppService],
